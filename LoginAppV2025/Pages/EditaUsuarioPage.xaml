@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginAppV2025.Pages.EditaUsuarioPage"
+             BackgroundColor="#a24d4b"
+            NavigationPage.HasNavigationBar="False"
+             Title="EditaUsuarioPage">
+    <VerticalStackLayout Margin="15"
+                     Padding="15"
+                     Spacing="5"
+                     >
+
+        <Label Text="CRIAR CONTA"
+           TextColor="#ffece8"
+           VerticalOptions="Center"
+           HorizontalOptions="Center"
+           FontSize="Title"/>
+
+        <Label x:Name="lblNome"
+               Text="Nome"
+               TextColor="#ffece8"
+               FontSize="Subtitle"/>
+
+        <Entry x:Name="txtNome"
+               Text="{Binding Nome}"
+               Placeholder="Digite seu Nome"
+               Keyboard="Text"
+               BackgroundColor="#ffece8"
+               TextColor="#a24d4b"/>
+
+        <Label x:Name="lblEmail"
+           Text="Email"
+           TextColor="#ffece8"
+           FontSize="Subtitle"/>
+
+        <Entry x:Name="txtEmail"
+               Text="{Binding Email}"
+               Placeholder="Digite seu Email"
+               Keyboard="Email"
+               BackgroundColor="#ffece8"
+               TextColor="#a24d4b"/>
+
+        <Label x:Name="lblSenha"
+           FontSize="Subtitle"
+           Text="Senha"
+           TextColor="#ffece8"/>
+
+        <Entry Placeholder="Digite sua Senha"
+           x:Name="txtSenha"
+           Text="{Binding Senha}"
+           IsPassword="True"
+           BackgroundColor="#ffece8"
+           TextColor="#a24d4b"/>
+
+
+        <Button Text="CADASTRAR"
+            TextColor="#a24d4b"
+            WidthRequest="250"
+            x:Name="btnCadastrar"
+            Clicked="btnCadastrar_Clicked"
+            BackgroundColor="#ffece8"/>
+
+        <Button Text="VOLTAR"
+            TextColor="#a24d4b"
+            WidthRequest="250"
+            x:Name="btnVoltar"
+            Clicked="btnVoltar_Clicked"
+            BackgroundColor="#ffece8"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

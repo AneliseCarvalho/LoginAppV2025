@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginAppV2025.Pages.LoginUsuarioPage"
+             Title="LoginUsuarioPage"
+             BackgroundColor="#a24d4b"
+             NavigationPage.HasNavigationBar="False"
+             >
+
+    <VerticalStackLayout Margin="15"
+                 Padding="15"
+                 Spacing="5"
+                 HorizontalOptions="FillAndExpand"
+                 VerticalOptions="CenterAndExpand">
+        <Image HeightRequest="250" WidthRequest="350" Source="atelie.png"/>
+
+        <Label Text="LOGIN"
+               TextColor="#ffece8"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               FontSize="Title"
+               FontFamily="LOGIN"/>
+
+        <Entry x:Name="txtEmail"
+           Placeholder="E-MAIL"
+           WidthRequest="310"
+           BackgroundColor="#ffece8"
+           PlaceholderColor="#a24d4b"/>
+
+        <Entry x:Name="txtSenha"
+            IsPassword="True"
+            Placeholder="SENHA"
+            WidthRequest="310"
+            BackgroundColor="#ffece8"
+            PlaceholderColor="#a24d4b"/>
+
+        <Button Text="Esqueci minha senha"
+                TextColor="#ffece8"
+                WidthRequest="250"
+                x:Name="btnEsqueci"
+                Clicked="btnEsqueci_Clicked"
+                BackgroundColor="Transparent"/>
+
+        <Button Text="ACESSAR"
+            TextColor="#a24d4b"
+            WidthRequest="250"
+            x:Name="btnEntrar"
+            Clicked="btnEntrar_Clicked"
+            BackgroundColor="#ffece8"/>
+
+        <Button Text="CADASTRAR"
+                TextColor="#a24d4b"
+                WidthRequest="250"
+                x:Name="btnRegistrar"
+                Clicked="btnRegistrar_Clicked"
+                BackgroundColor="#ffece8"/>
+    </VerticalStackLayout>
+
+</ContentPage>
